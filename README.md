@@ -1,0 +1,1 @@
+# NCHU_AI_Text_Detection_App
